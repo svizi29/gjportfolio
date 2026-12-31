@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090705"><title>Gašper Jager — The screening room</title>
+<link rel="preload" href="volume.jpg" as="image"><link rel="preload" as="font" href="latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="room.css"></head>
+<body>
+<div id="set" aria-hidden="true"><img src="volume.jpg" class="on" fetchpriority="high" alt=""><canvas id="dust"></canvas></div>
+<header><button id="home" aria-label="Screening room home"><svg viewBox="0 0 56 48" class="mark"><path d="M37 14C28 -2 5 5 5 23S24 46 36 36V25H25M31 6H51M44 6V31Q44 46 31 44Q25 43 23 39"/><path stroke-width="2.6" d="M41 6V33M9 14Q4 26 12 35"/></svg></button>
+<div class="tools"><button id="about">About</button><button id="sound" aria-pressed="false"><svg viewBox="0 0 26 22"><path d="M1 9v4M6 5v12M11 1v20M16 7v8M21 4v14M26 9v4"/></svg><span>Sound off</span></button><button id="full" aria-label="Enter fullscreen"><svg viewBox="0 0 24 24"><path d="M2 9V2H9M15 2H22V9M22 15V22H15M9 22H2V15"/></svg></button></div></header>
+<main id="intro"><h1>Gašper <br><i>Jager</i></h1><p class="label">Director &amp; visual storyteller</p></main>
+<nav hidden aria-label="Explore the work">
+<button><svg viewBox="0 0 36 30"><rect x="2" y="3" width="32" height="24" rx="1"/><rect x="6" y="7" width="24" height="15"/><path d="M14 24.5h8"/></svg>Photography</button>
+<button><svg viewBox="0 0 36 30"><circle cx="16" cy="15" r="13"/><circle cx="16" cy="8" r="3.3"/><circle cx="16" cy="22" r="3.3"/><circle cx="9" cy="15" r="3.3"/><circle cx="23" cy="15" r="3.3"/><path d="M16 28H35"/></svg>Motion</button>
+<button><svg viewBox="0 0 36 30"><ellipse cx="18" cy="15" rx="16" ry="12"/><ellipse cx="18" cy="15" rx="8" ry="12"/><path d="M2 15H34M18 3V27M5 8Q18 14 31 8M5 22Q18 16 31 22"/></svg>Worlds</button>
+<button><svg viewBox="0 0 36 30"><path d="M4 27L8 13L23 5L31 13L17 24ZM21 7L27 1L35 9L29 15M4 27L15 17"/><circle cx="16.5" cy="15.5" r="2"/></svg>Writing</button>
+</nav><button hidden id="retry">Reload collections</button>
+<dialog id="room"><div id="bar"><button id="back"><svg viewBox="0 0 24 24"><path d="M4 4L20 20M20 4L4 20"/></svg>Exit</button><span id="section" class="label"></span><button id="audio" aria-pressed="false">Sound off</button></div>
+<section id="photo"><div class="projection"><button id="slide" aria-label="Show next slide"><img id="image" alt=""></button></div></section>
+<section id="motion"><div class="movie"><video playsinline preload="metadata" controls loop></video><button id="leader" aria-label="Skip countdown"><b>3</b></button></div>
+<div class="strip"><canvas id="frames"></canvas><div id="needle"></div><input aria-label="Scrub film" id="scrub" type="range" min="0" max="1000" value="0"></div></section>
+<section id="world"><canvas id="studio" aria-label="Virtual production stage. Drag to move the camera."></canvas><div id="stageTools"><button id="push">Enter the set</button><button id="swap">Change scene</button></div></section>
+<section id="writing"><article></article></section>
+<section id="bio"><div><h2>Behind the lens</h2><p>I’m Gašper. I create extraordinary worlds to tell deeply human stories. <i>Sometimes, I step inside them myself.</i></p><p>As a kid, I built worlds in the sand with sticks. Later, I found that same freedom on stage, in a heavy costume, moving through a scene. I still go looking for it with a camera.</p><a href="poster.pdf" target="_blank" rel="noopener">View the poster</a></div></section>
+<footer><button id="prev">Previous</button><div aria-live="polite"><span id="caption"></span><small id="count"></small></div><button id="next">Next</button></footer>
+</dialog><script src="sound.js"></script><script src="library.js"></script><script src="room.js"></script>
+</body></html>
